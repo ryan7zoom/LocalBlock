@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">LocalBlock</string>
+    <string name="accessibility_service_description">Detects when a blocked app is opened during an active focus session and returns you to the home screen. LocalBlock does not read screen content.</string>
+</resources>
